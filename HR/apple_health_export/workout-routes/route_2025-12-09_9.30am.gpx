@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Apple Health Export" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <time>2026-01-24T13:57:31Z</time>
+  </metadata>
+  <trk>
+    <name>Route 2025-12-09 9:30am</name>
+    <trkseg>
+      <trkpt lon="127.734178" lat="26.268065"><ele>21.883371</ele><time>2025-12-09T00:30:10Z</time><extensions><speed>0.000890</speed><course>40.257974</course><hAcc>2.347525</hAcc><vAcc>1.397727</vAcc></extensions></trkpt>
+      <trkpt lon="127.734180" lat="26.268066"><ele>21.442636</ele><time>2025-12-09T00:30:11Z</time><extensions><speed>0.000818</speed><course>312.682924</course><hAcc>2.169821</hAcc><vAcc>1.224877</vAcc></extensions></trkpt>
+      <trkpt lon="127.734181" lat="26.268066"><ele>21.050087</ele><time>2025-12-09T00:30:12Z</time><extensions><speed>0.024512</speed><course>258.589158</course><hAcc>2.032192</hAcc><vAcc>1.089895</vAcc></extensions></trkpt>
+      <trkpt lon="127.734180" lat="26.268066"><ele>20.705095</ele><time>2025-12-09T00:30:13Z</time><extensions><speed>0.401292</speed><course>255.941016</course><hAcc>1.911108</hAcc><vAcc>0.987438</vAcc></extensions></trkpt>
+      <trkpt lon="127.734179" lat="26.268065"><ele>20.404555</ele><time>2025-12-09T00:30:14Z</time><extensions><speed>0.027812</speed><course>258.427633</course><hAcc>1.797329</hAcc><vAcc>0.912242</vAcc></extensions></trkpt>
+      <trkpt lon="127.734179" lat="26.268065"><ele>20.170666</ele><time>2025-12-09T00:30:15Z</time><extensions><speed>0.011349</speed><course>72.960237</course><hAcc>1.705865</hAcc><vAcc>0.853215</vAcc></extensions></trkpt>
+      <trkpt lon="127.734180" lat="26.268065"><ele>19.914876</ele><time>2025-12-09T00:30:16Z</time><extensions><speed>0.021257</speed><course>76.160622</course><hAcc>1.616644</hAcc><vAcc>0.804110</vAcc></extensions></trkpt>
+      <trkpt lon="127.734181" lat="26.268065"><ele>19.631068</ele><time>2025-12-09T00:30:17Z</time><extensions><speed>0.031110</speed><course>78.406170</course><hAcc>1.534375</hAcc><vAcc>0.757083</vAcc></extensions></trkpt>
+      <trkpt lon="127.734181" lat="26.268065"><ele>19.325226</ele><time>2025-12-09T00:30:18Z</time><extensions><speed>0.000329</speed><course>80.287305</course><hAcc>1.495628</hAcc><vAcc>0.708370</vAcc></extensions></trkpt>
+      <trkpt lon="127.734182" lat="26.268065"><ele>19.017386</ele><time>2025-12-09T00:30:19Z</time><extensions><speed>0.001148</speed><course>82.580381</course><hAcc>1.457625</hAcc><vAcc>0.657411</vAcc></extensions></trkpt>
+      <trkpt lon="127.734182" lat="26.268065"><ele>18.724657</ele><time>2025-12-09T00:30:20Z</time><extensions><speed>0.031699</speed><course>255.371710</course><hAcc>1.427966</hAcc><vAcc>0.604511</vAcc></extensions></trkpt>
+      <trkpt lon="127.734182" lat="26.268065"><ele>18.455092</ele><time>2025-12-09T00:30:21Z</time><extensions><speed>0.036147</speed><course>255.302320</course><hAcc>1.405209</hAcc><vAcc>0.549540</vAcc></extensions></trkpt>
+      <trkpt lon="127.734182" lat="26.268065"><ele>18.210761</ele><time>2025-12-09T00:30:22Z</time><extensions><speed>0.008594</speed><course>213.747993</course><hAcc>1.368572</hAcc><vAcc>0.492191</vAcc></extensions></trkpt>
+      <trkpt lon="127.734182" lat="26.268065"><ele>17.992076</ele><time>2025-12-09T00:30:23Z</time><extensions><speed>0.024086</speed><course>90.514986</course><hAcc>1.346860</hAcc><vAcc>0.432869</vAcc></extensions></trkpt>
+      <trkpt lon="127.734182" lat="26.268065"><ele>17.800391</ele><time>2025-12-09T00:30:24Z</time><extensions><speed>0.024103</speed><course>91.566088</course><hAcc>1.329340</hAcc><vAcc>0.373773</vAcc></extensions></trkpt>
+      <trkpt lon="127.734183" lat="26.268065"><ele>17.639055</ele><time>2025-12-09T00:30:25Z</time><extensions><speed>0.022139</speed><course>94.215070</course><hAcc>1.317669</hAcc><vAcc>0.320042</vAcc></extensions></trkpt>
+      <trkpt lon="127.734183" lat="26.268065"><ele>17.511368</ele><time>2025-12-09T00:30:26Z</time><extensions><speed>0.020183</speed><course>97.264348</course><hAcc>1.312718</hAcc><vAcc>0.278183</vAcc></extensions></trkpt>
+      <trkpt lon="127.734183" lat="26.268065"><ele>17.416872</ele><time>2025-12-09T00:30:27Z</time><extensions><speed>0.018484</speed><course>99.127450</course><hAcc>1.307830</hAcc><vAcc>0.251213</vAcc></extensions></trkpt>
+      <trkpt lon="127.734183" lat="26.268065"><ele>17.351270</ele><time>2025-12-09T00:30:28Z</time><extensions><speed>0.016963</speed><course>99.290975</course><hAcc>1.301928</hAcc><vAcc>0.237036</vAcc></extensions></trkpt>
+      <trkpt lon="127.734184" lat="26.268065"><ele>17.308668</ele><time>2025-12-09T00:30:29Z</time><extensions><speed>0.015422</speed><course>99.305288</course><hAcc>1.298643</hAcc><vAcc>0.231101</vAcc></extensions></trkpt>
+      <trkpt lon="127.734184" lat="26.268065"><ele>17.286105</ele><time>2025-12-09T00:30:30Z</time><extensions><speed>0.014088</speed><course>99.306554</course><hAcc>1.295950</hAcc><vAcc>0.229848</vAcc></extensions></trkpt>
+      <trkpt lon="127.734184" lat="26.268065"><ele>17.275006</ele><time>2025-12-09T00:30:31Z</time><extensions><speed>0.012938</speed><course>99.306665</course><hAcc>1.297471</hAcc><vAcc>0.230184</vAcc></extensions></trkpt>
+      <trkpt lon="127.734183" lat="26.268064"><ele>17.265421</ele><time>2025-12-09T00:30:32Z</time><extensions><speed>0.009515</speed><course>149.372034</course><hAcc>1.278655</hAcc><vAcc>0.230697</vAcc></extensions></trkpt>
+      <trkpt lon="127.734183" lat="26.268063"><ele>17.261298</ele><time>2025-12-09T00:30:33Z</time><extensions><speed>0.011037</speed><course>178.434502</course><hAcc>1.278497</hAcc><vAcc>0.230869</vAcc></extensions></trkpt>
+      <trkpt lon="127.734183" lat="26.268063"><ele>17.257645</ele><time>2025-12-09T00:30:34Z</time><extensions><speed>0.016062</speed><course>197.935540</course><hAcc>1.279863</hAcc><vAcc>0.230750</vAcc></extensions></trkpt>
+      <trkpt lon="127.734182" lat="26.268062"><ele>17.261640</ele><time>2025-12-09T00:30:35Z</time><extensions><speed>0.022080</speed><course>208.914738</course><hAcc>1.284618</hAcc><vAcc>0.231720</vAcc></extensions></trkpt>
+      <trkpt lon="127.734181" lat="26.268062"><ele>17.279230</ele><time>2025-12-09T00:30:36Z</time><extensions><speed>0.027367</speed><course>215.521806</course><hAcc>1.293809</hAcc><vAcc>0.236904</vAcc></extensions></trkpt>
+      <trkpt lon="127.734181" lat="26.268061"><ele>17.315467</ele><time>2025-12-09T00:30:37Z</time><extensions><speed>0.033391</speed><course>218.575848</course><hAcc>1.304128</hAcc><vAcc>0.251482</vAcc></extensions></trkpt>
+      <trkpt lon="127.734180" lat="26.268061"><ele>17.373000</ele><time>2025-12-09T00:30:38Z</time><extensions><speed>0.039574</speed><course>220.843385</course><hAcc>1.316174</hAcc><vAcc>0.281380</vAcc></extensions></trkpt>
+      <trkpt lon="127.734180" lat="26.268060"><ele>17.462205</ele><time>2025-12-09T00:30:39Z</time><extensions><speed>0.047373</speed><course>222.269828</course><hAcc>1.329570</hAcc><vAcc>0.329229</vAcc></extensions></trkpt>
+      <trkpt lon="127.734179" lat="26.268060"><ele>17.542599</ele><time>2025-12-09T00:30:40Z</time><extensions><speed>0.051850</speed><course>223.564282</course><hAcc>1.352065</hAcc><vAcc>0.395382</vAcc></extensions></trkpt>
+      <trkpt lon="127.734179" lat="26.268059"><ele>17.622805</ele><time>2025-12-09T00:30:41Z</time><extensions><speed>0.059601</speed><course>224.572409</course><hAcc>1.376323</hAcc><vAcc>0.474010</vAcc></extensions></trkpt>
+      <trkpt lon="127.734178" lat="26.268059"><ele>17.693582</ele><time>2025-12-09T00:30:42Z</time><extensions><speed>0.107736</speed><course>224.861604</course><hAcc>1.406766</hAcc><vAcc>0.561139</vAcc></extensions></trkpt>
+      <trkpt lon="127.734178" lat="26.268058"><ele>17.747604</ele><time>2025-12-09T00:30:43Z</time><extensions><speed>0.070688</speed><course>224.883662</course><hAcc>1.469130</hAcc><vAcc>0.655676</vAcc></extensions></trkpt>
+      <trkpt lon="127.734176" lat="26.268057"><ele>17.779958</ele><time>2025-12-09T00:30:44Z</time><extensions><speed>0.308327</speed><course>225.295433</course><hAcc>1.521212</hAcc><vAcc>0.758354</vAcc></extensions></trkpt>
+      <trkpt lon="127.734174" lat="26.268055"><ele>17.788187</ele><time>2025-12-09T00:30:45Z</time><extensions><speed>0.315151</speed><course>225.473735</course><hAcc>1.766508</hAcc><vAcc>0.870918</vAcc></extensions></trkpt>
+      <trkpt lon="127.734172" lat="26.268053"><ele>17.772239</ele><time>2025-12-09T00:30:46Z</time><extensions><speed>0.208208</speed><course>224.817942</course><hAcc>2.066953</hAcc><vAcc>0.995494</vAcc></extensions></trkpt>
+      <trkpt lon="127.734171" lat="26.268053"><ele>17.734340</ele><time>2025-12-09T00:30:47Z</time><extensions><speed>0.034593</speed><course>223.233777</course><hAcc>2.263553</hAcc><vAcc>1.134204</vAcc></extensions></trkpt>
+      <trkpt lon="127.734171" lat="26.268052"><ele>17.678705</ele><time>2025-12-09T00:30:48Z</time><extensions><speed>0.016585</speed><course>221.033145</course><hAcc>2.309531</hAcc><vAcc>1.288973</vAcc></extensions></trkpt>
+      <trkpt lon="127.734171" lat="26.268052"><ele>17.611310</ele><time>2025-12-09T00:30:49Z</time><extensions><speed>0.040022</speed><course>220.058704</course><hAcc>2.413058</hAcc><vAcc>1.461458</vAcc></extensions></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
